@@ -1,0 +1,236 @@
+[
+    {
+        "number": 1,
+        "par": 4,
+        "distance": {
+            "brown": 434,
+            "green": 419,
+            "white": 409,
+            "yellow": 350
+        },
+        "description_en": "Favor left side of fairway on tee shot to leave an open look at the green. A good tee shot will leave a mid to long iron approach to green protected by two green side bunkers. Don’t go long on your approach, as it will leave you a difficult pitch to get up and down. A par on this hole is a great way to start your round.",
+        "description_zh": "开球时建议瞄向球道左侧，以便为攻岭提供更好的视野。理想的开球会为你留下中长铁杆的攻岭距离，果岭周围有两个沙坑保护。攻岭时长杆不要打过头，否则回切救球会非常困难。以标准杆开启这一洞是开始整场球赛的绝佳方式。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-1.jpg"
+    },
+    {
+        "number": 2,
+        "par": 4,
+        "distance": {
+            "brown": 361,
+            "green": 344,
+            "white": 323,
+            "yellow": 283
+        },
+        "description_en": "Fairway metal or hybrid is recommended on this short but demanding par 4.  Favor the left side of the fairway. Avoid going right as it will leave you a blind second shot amongst a small grove of Torreys.  Good tee shot leaves you a short iron into a green protected by two massive bunkers. ",
+        "description_zh": "这条短但极具挑战的4杆洞建议使用球道木或混合杆。开球瞄向球道左侧。避免打向右侧，否则第二杆将被一小片托里松遮挡形成盲区。成功的开球后，你只需短铁杆即可攻上由两个巨大沙坑保护的果岭。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-2.jpg"
+    },
+    {
+        "number": 3,
+        "par": 3,
+        "distance": {
+            "brown": 159,
+            "green": 146,
+            "white": 142,
+            "yellow": 106
+        },
+        "description_en": "Overlooking La Jolla, South Course’s signature Par 3, is the most picturesque of all the Par 3’s on the course. Club selection is of utmost importance as the hole can play as short as a 9 iron, and as long as a hybrid. Playing downhill, a good tee shot will leave you middle of green. Avoid going long here as it will leave you a very difficult pitch to get up and down.",
+        "description_zh": "俯瞰拉霍亚（La Jolla），这是南场标志性的3杆洞，也是全场风景最美的一洞。选杆至关重要，根据风向和旗杆位置，可能用到9号铁，也可能需要混合杆。这是一个下坡洞，理想的开球应停在果岭中央。切记不要打得太深，否则回切救球将非常棘手。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-3.jpg"
+    },
+    {
+        "number": 4,
+        "par": 4,
+        "distance": {
+            "brown": 462,
+            "green": 420,
+            "white": 384,
+            "yellow": 353
+        },
+        "description_en": "The second longest of the daunting Par 4’s at Torrey Pines, hole #4 requires a good tee shot that will leave you a long iron or fairway metal into a green protected by a bunker on the left.  Play approach to the right of the green to allow the contours of the green complex to feed the ball to the middle of the green.  A par here is a good score.",
+        "description_zh": "作为托里松球场第二长的4杆洞，4号洞需要扎实的开球。第二杆通常需要长铁或球道木攻向左侧带沙坑的果岭。建议瞄向果岭右侧，利用果岭的地形起伏让球滚向中央。在这里保住标准杆就是很棒的成绩。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-4.jpg"
+    },
+    {
+        "number": 5,
+        "par": 4,
+        "distance": {
+            "brown": 404,
+            "green": 393,
+            "white": 382,
+            "yellow": 320
+        },
+        "description_en": "A good tee shot will leave you beyond the rise and past both fairway bunkers leaving you mid iron into a green protected by two greenside bunkers.",
+        "description_zh": "一次成功的开球应飞越坡顶并避开两侧的球道沙坑，为你留下中铁杆攻岭的机会。果岭由两个侧方沙坑守护。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-5.jpg"
+    },
+    {
+        "number": 6,
+        "par": 5,
+        "distance": {
+            "brown": 530,
+            "green": 505,
+            "white": 449,
+            "yellow": 431
+        },
+        "description_en": "With 3 of the first 5 holes being 450 yds or more, the first Par 5 is a welcomed sight!  Playing downwind this dogleg right Par 5 requires a tee shot that favors the right side to avoid the fairway bunkers on the left.  A good layup shot will leave you a wedge into a two-tiered green.",
+        "description_zh": "在前五洞中有三洞超过450码后，第一个5杆洞的出现令人倍感慰藉。这个右狗腿洞通常顺风，开球应偏向右侧以避开左侧的球道沙坑。合理的过水/过渡球（layup）将为你留下挖起杆攻上这个双层果岭的机会。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-6.jpg"
+    },
+    {
+        "number": 7,
+        "par": 4,
+        "distance": {
+            "brown": 443,
+            "green": 424,
+            "white": 387,
+            "yellow": 378
+        },
+        "description_en": "This dogleg right Par 4 requires a tee shot that favors the left side.  A good tee shot will leave you a mid iron approach to an elevated green that slopes severely back to front.  Don’t go long here and avoid the massive greenside bunker on the right.  As with all the Par 4’s, par is a good score here.",
+        "description_zh": "这个右狗腿4杆洞要求开球瞄向左侧。成功的开球会留下中铁杆距离来对付这个前方倾斜严重的炮台果岭。切记不要打过头，并避开右侧巨大的果岭沙坑。在这个难缠的4杆洞，保Par就是胜利。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-7.jpg"
+    },
+    {
+        "number": 8,
+        "par": 3,
+        "distance": {
+            "brown": 161,
+            "green": 149,
+            "white": 139,
+            "yellow": 90
+        },
+        "description_en": "Add an extra club on this uphill Par 3 to avoid the bunker protecting the front of this green.",
+        "description_zh": "在这个上坡3杆洞建议多选一档杆，以飞越阻挡在果岭前方的沙坑。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-8.jpg"
+    },
+    {
+        "number": 9,
+        "par": 5,
+        "distance": {
+            "brown": 535,
+            "green": 514,
+            "white": 457,
+            "yellow": 432
+        },
+        "description_en": "Grip it and rip it!  What you see is what you get with this straight Par 5. The par 5 is reachable by only the longest hitters, so most players must hit the fairway from the tee to allow an aggressive lay up, which in turn will allow an accurate third shot and a chance to make birdie.",
+        "description_zh": "全力挥杆吧！这个笔直的5杆洞一目了然。只有重炮手才能尝试两上，大多数球员应专注于开球上球道，从而通过第二杆的积极推进为精准的第三杆创造机会，争取抓鸟。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-9.jpg"
+    },
+    {
+        "number": 10,
+        "par": 4,
+        "distance": {
+            "brown": 371,
+            "green": 352,
+            "white": 308,
+            "yellow": 294
+        },
+        "description_en": "The best way to start the second nine with a birdie is to hit left center of the fairway from the tee, then hit a short iron to a sloping green that is guarded by bunkers on the front left and right.",
+        "description_zh": "后九洞抓鸟开局的最佳策略是开球瞄向球道左中位置。随后用短铁杆攻向由于两侧沙坑包围的倾斜果岭。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-10.jpg"
+    },
+    {
+        "number": 11,
+        "par": 3,
+        "distance": {
+            "brown": 202,
+            "green": 190,
+            "white": 171,
+            "yellow": 104
+        },
+        "description_en": "Club selection is key on this long downhill Par 3.  This par 3 usually plays several yards longer than its official yardage because it plays into and across the prevailing wind. Don’t look for many approach shots to come to rest in the center of the green, as a severe slope will filter shots from right to left.",
+        "description_zh": "在这个漫长的下坡3杆洞，选杆是核心。受横切风和逆风影响，此洞实际击球距离通常比标准码数更长。由于果岭地形剧烈向左倾斜，球很难停在果岭中央，通常会向左滚去。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-11.jpg"
+    },
+    {
+        "number": 12,
+        "par": 4,
+        "distance": {
+            "brown": 458,
+            "green": 444,
+            "white": 411,
+            "yellow": 370
+        },
+        "description_en": "A generous fairway invites players to be aggressive off the tee. Anything less than a well-struck drive won’t allow this green to be reached in two. The ideal position for those who miss the green is short, since the green, which runs some 35 yards deep, is receptive to uphill chip shots.",
+        "description_zh": "宽阔的球道鼓励球员开球时积极发力。只有非常扎实的开球才有可能两上。如果无法上果岭，留在前面是最理想的，因为这个长达35码的深果岭非常适合处理上坡切球。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-12.jpg"
+    },
+    {
+        "number": 13,
+        "par": 5,
+        "distance": {
+            "brown": 539,
+            "green": 514,
+            "white": 486,
+            "yellow": 407
+        },
+        "description_en": "A new tee has been added, back and to the left, calling for a drive of at least 240 yards to carry the canyon. Should players choose to go for the green in two, they will need to carry the second shot some 260 yards as the green is elevated and protected by bunkers and rough in front.",
+        "description_zh": "新增加的发球台位于左后方，要求开球至少飞行240码才能跨越峡谷。若想尝试两上，第二杆需在大约260码外跨越前方的沙坑和粗草区，攻上高度增加的炮台果岭。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-13.jpg"
+    },
+    {
+        "number": 14,
+        "par": 4,
+        "distance": {
+            "brown": 414,
+            "green": 394,
+            "white": 359,
+            "yellow": 277
+        },
+        "description_en": "With the canyon running all along the left of the fairway, players will be sure to play the ball safely out to the right, probably with a fairway wood. The most difficult hole location will be back right, but any shots missed long could result in bogey or worse, as there are hazards just off the back of the green.",
+        "description_zh": "由于峡谷紧贴球道左侧，建议球员通过球道木将球安全地打向右侧。当旗杆处于果岭右后方时难度最大。切记不要打长，因为果岭后方紧邻障碍区，极易导致博忌或更糟的成绩。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-14.jpg"
+    },
+    {
+        "number": 15,
+        "par": 4,
+        "distance": {
+            "brown": 394,
+            "green": 355,
+            "white": 339,
+            "yellow": 276
+        },
+        "description_en": "Players who shape their shots will not find much room here. Eucalyptus trees protect both sides of this tight fairway and the slightly uphill green slopes aggressively from right to left. Shots coming from the right had better land softly if a player wants to have putter in hand for his third shot.",
+        "description_zh": "这对做球型球员来说空间有限。桉树封锁了狭窄球道的两侧，微上坡的果岭剧烈地从右向左倾斜。从右侧切回的球必须落点极柔，才能确保下杆能握上推杆。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-15.jpg"
+    },
+    {
+        "number": 16,
+        "par": 3,
+        "distance": {
+            "brown": 204,
+            "green": 183,
+            "white": 151,
+            "yellow": 142
+        },
+        "description_en": "Two teeing grounds will have a dramatic effect on how this hole is played. The shorter tee, to the left, brings two greenside bunkers into play, but players can aim right and ride the prevailing breeze. The front of the green is open from the longer tee, but the wind can complicate the angle.",
+        "description_zh": "两个不同的发球位置导致打法迥异。左侧较短的发球台让果岭沙坑成为威胁，但球员可以瞄向右侧借风回拉。长发球台方向虽然前方开阔，但侧风会使击球角度变得非常复杂。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-16.jpg"
+    },
+    {
+        "number": 17,
+        "par": 4,
+        "distance": {
+            "brown": 422,
+            "green": 398,
+            "white": 375,
+            "yellow": 346
+        },
+        "description_en": "A high draw from the tee will take the fairway bunker on the right, 275 yards to the front of it, out of play. That will leave a middle-to-short-iron approach to an elevated, wide, and severely undulating green protected by two bunkers in front.",
+        "description_zh": "开球打出高弹道的拉地球（draw）可以避开右侧275码处的球道沙坑。这能为你留下中短铁杆的距离，去攻这个被前方两座沙坑保护的、宽阔且起伏剧烈的炮台果岭。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-17.jpg"
+    },
+    {
+        "number": 18,
+        "par": 5,
+        "distance": {
+            "brown": 522,
+            "green": 491,
+            "white": 473,
+            "yellow": 414
+        },
+        "description_en": "The closing hole is a great par 5 – basically straight but with a twist in the drive zone – on which anything can happen. Just ask Bruce Devlin. In contention for the 1975 Andy Williams San Diego Open, the Australian took six hacks to get his ball out of the water in front of the green on his way to making a 10. The pond is now called “Devlin’s Billabong”.",
+        "description_zh": "收官洞是一个精彩的5杆洞——大体笔直但在开球区有变数，任何意外都可能发生。1975年圣地亚哥公开赛上，布鲁斯·德夫林曾在这里的水障中打了六杆才脱困，最终在该洞吞下10杆。那个水池如今被称为“德夫林的潭水”。",
+        "image_url": "https://www.torreypines.com/wp-content/uploads/2024/11/south-18.jpg"
+    }
+]
